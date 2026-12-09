@@ -57,6 +57,7 @@ Software and extensions designed to turn authentic media into interactive learni
 
 - [LUTE (Language Understanding Through Text Employment)](https://github.com/LUTE-org/lute-v3) — Open-source Web-based learning tool for reading foreign text with integrated dictionary lookups and term tracking.
 - [Jidoujisho](https://github.com/lrorpilla/jidoujisho) — Mobile reader application integrating popup dictionaries, text parsing, and instant card creation for language immersion.
+- [JLPT Read](https://jlptread.com/words/furigana) — Japanese morphological furigana analyzer (Lindera + IPADIC) and JLPT N5–N1 graded reader with popup dictionary, audio, and 6-language translations across Web, iOS, and Android.
 
 ### Video & Audio Tools
 
