@@ -57,6 +57,7 @@ Software and extensions designed to turn authentic media into interactive learni
 
 - [LUTE (Language Understanding Through Text Employment)](https://github.com/LUTE-org/lute-v3) — Open-source Web-based learning tool for reading foreign text with integrated dictionary lookups and term tracking.
 - [Jidoujisho](https://github.com/lrorpilla/jidoujisho) — Mobile reader application integrating popup dictionaries, text parsing, and instant card creation for language immersion.
+- [KanaPanel](https://github.com/elgansayer/KanaPanel) — Open-source comic reader for low-vision readers and language learners that shows one panel at a time with its text in large print, tap-to-look-up words, and Anki export, using AI to recognize and translate the text.
 
 ### Video & Audio Tools
 
